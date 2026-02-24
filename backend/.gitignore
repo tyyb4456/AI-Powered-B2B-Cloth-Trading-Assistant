@@ -1,0 +1,6 @@
+.env
+__pycache__
+B2B-textile-assistant.db
+B2B-textile-assistant.db-shm
+B2B-textile-assistant.db-wal
+app.log
